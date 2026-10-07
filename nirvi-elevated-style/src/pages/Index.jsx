@@ -15,58 +15,58 @@ import './HomePage.css';
 const HERO_SLIDES = [
   {
     id: 1,
-    src: 'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/product-1783033831977-086ebfc6c2bc-secondd.webp',
+    src: 'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/product-1791403701038-d54d6ce7a23a-IMG_0987.webp',
     alt: 'Luxury fashion editorial — model in designer outfit',
   },
   {
     id: 2,
-    src: 'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/product-1783033831430-fa48999cd164-thirdd.webp',
+    src: 'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/product-1791403702079-36a68f77fbe6-IMG_0988.webp',
     alt: 'Luxury fashion editorial — elegant look',
   },
   {
     id: 3,
-    src: 'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/product-1783033832075-7c24c169c607-Firstt.webp',
+    src: 'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/product-1791403702532-3d38c947f1b4-IMG_0989.webp',
     alt: 'Luxury fashion editorial — signature style',
   },
 ];
 
-const PROMO_FULL_4 = 'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/product-1782038732126-996bff7d90ee-seventh.webp';
+const PROMO_FULL_4 = 'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/product-1791403702306-6d9cc8117af5-IMG_0990.webp';
 
 
 const INSTAGRAM_REELS = [
   {
     id: 1,
-    videoUrl: 'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/vris+reel+3.webm',
+    videoUrl: 'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/reel1.mp4',
     instagramUrl: 'https://www.instagram.com/reel/DZsFnoThqPA/?igsh=MWl0eGszaHhzbmV1cA==',
     views: '21.4k',
   },
   {
     id: 2,
-    videoUrl: 'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/vris.webm',
+    videoUrl: 'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/reel2.mp4',
     instagramUrl: 'https://www.instagram.com/reel/DZpAn5zBphN/?igsh=MXF3ZnlnZmY4b2x5Mg==',
     views: '10.3k',
   },
   {
     id: 3,
-    videoUrl: 'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/IMG_8782.webm',
+    videoUrl: 'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/reel3.mp4',
     instagramUrl: 'https://www.instagram.com/reel/DZ4sfasha8w/?igsh=eGIwZHMxNzhraGdk',
     views: '15.1k',
   },
   {
     id: 4,
-    videoUrl: 'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/IMG_8260.webm',
+    videoUrl: 'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/reel4.mp4',
     instagramUrl: 'https://www.instagram.com/reel/DaAgYrah1LG/?igsh=aGFzeDBxOWtqMzJp',
     views: '8.2k',
   },
   {
     id: 5,
-    videoUrl: 'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/IMG_8284.webm',
+    videoUrl: 'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/reel5.mp4',
     instagramUrl: 'https://www.instagram.com/reel/DZcgnEXhMDS/?igsh=bGNmOHYyaTRhNGM5',
     views: '32.5k',
   },
   {
     id: 6,
-    videoUrl: 'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/IMG_4645.webm',
+    videoUrl: 'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/reel6.mp4',
     instagramUrl: 'https://www.instagram.com/reel/DaKqFXnh2m2/?igsh=OHNjMWxoYnVpNzRo',
     views: '12.8k',
   },
@@ -212,11 +212,11 @@ const FullBleedImage = ({ src, alt, id, mobileHeight, to }) => (
 // SECTION 6 — Promo Cards
 // ═══════════════════════════════════════════════════════════════════════
 const CATEGORY_CARDS = [
-  { title: 'Indo Western', src: 'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/product-1786057854526-21523b0cb761-IMG_3843.webp', to: '/shop?cat=indo%20western' },
-  { title: 'Tops', src: 'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/product-1783188561366-1128e026c30e-Catone.webp', to: '/shop?cat=tops' },
-  { title: 'Skirts', src: 'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/product-1783188503890-0f854ea8a047-carfour.webp', to: '/shop?cat=skirts' },
-  { title: 'Dresses', src: 'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/product-1783188504150-8d0d4fdff658-catthird.webp', to: '/shop?cat=dresses' },
-  { title: 'Full Set', src: 'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/product-1783188504221-7aebc1eca5ec-Catsecond.webp', to: '/shop?cat=full%20set' },
+  { title: 'Indo Western', src: 'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/product-1791394793270-dbafa3e63833-DSC01920-1.webp', to: '/shop?cat=indo%20western' },
+  { title: 'Tops', src: 'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/product-1791403945596-5970aa0dff4a-30.webp', to: '/shop?cat=tops' },
+  { title: 'Skirts', src: 'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/product-1791403944335-bc1c7170ac7b-21.webp', to: '/shop?cat=skirts' },
+  { title: 'Dresses', src: 'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/product-1791403945370-0eec1eb31a2a-11.webp', to: '/shop?cat=dresses' },
+  { title: 'Full Set', src: 'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/product-1791403945822-decdbb47d346-24.webp', to: '/shop?cat=full%20set' },
 ];
 
 const ShopByCategories = () => {

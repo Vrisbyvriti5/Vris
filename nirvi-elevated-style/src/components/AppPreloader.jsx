@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect, useCallback, useRef } from 'react';
+import React, { useState, useEffect, useCallback, useRef } from 'react';
 
 /* ─── Critical images to preload before revealing the site ───────────────
    We preload the first 2 hero slides + first secondary slide so the above-
@@ -6,10 +6,10 @@
    after the site is visible.                                              */
 const CRITICAL_IMAGES = [
   // Hero slider — first 2 slides
-  'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/product-1782038691292-49467ab07788-First.webp',
-  'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/product-1782038691204-60363ba52cb1-Second.webp',
+  'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/product-1791403701038-d54d6ce7a23a-IMG_0987.webp',
+  'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/product-1791403702079-36a68f77fbe6-IMG_0988.webp',
   // Secondary slider — first slide
-  'https://vrisbyvriti-assets.s3.ap-south-1.amazonaws.com/products/product-1782038690810-4e556c0cc880-fourth2.webp',
+  'https://vris-store-assets.s3.ap-south-1.amazonaws.com/products/product-1791403702532-3d38c947f1b4-IMG_0989.webp',
 ];
 
 /** Minimum time the loader stays visible so the animation feels intentional */
