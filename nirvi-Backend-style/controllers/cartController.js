@@ -111,7 +111,13 @@ const updateCartItem = async (req, res) => {
 const removeFromCart = async (req, res) => {
   try {
     const { cartItemId } = req.params;
-    const removed = await CartModel.removeItem(req.user.id, parseInt(cartItemId, 10));
+    const parsedId = parseInt(cartItemId, 10);
+
+    if (!parsedId || isNaN(parsedId)) {
+      return res.status(400).json({ success: false, message: 'Invalid cart item ID.' });
+    }
+
+    const removed = await CartModel.removeItem(req.user.id, parsedId);
 
     if (!removed) {
       return res.status(404).json({ success: false, message: 'Cart item not found.' });

@@ -378,11 +378,9 @@ const razorpayWebhook = async (req, res) => {
     // Send confirmation email
     try {
       await sendOrderConfirmationNotification({
-        orderId: order.id,
         userId,
-        items: orderPayload.items,
-        total: amountPaid,
-        address: orderPayload.address,
+        order,
+        orderPayload,
       });
     } catch (emailErr) {
       console.error('[Webhook] Email failed:', emailErr.message);
